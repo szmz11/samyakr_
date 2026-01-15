@@ -1,0 +1,2 @@
+# This file ensures the data directory is tracked by git
+# JSON database files are created automatically on first run
